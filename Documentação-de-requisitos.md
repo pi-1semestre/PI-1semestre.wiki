@@ -3,13 +3,13 @@
 
 -  **1.1 Impacto:** Deve conter frase de impacto clara e objetiva.
 -  **1.2 Visual:** Deve apresentar imagens reais de animais resgatados.
--  **1.3 CTAs (Call to Action):** Deve possuir botões de ação visíveis: **Adotar**, **Doar** e **Voluntariar**.
+-  **1.3 CTA's (Call to Action):** Deve possuir botões de ação visíveis: **P**, **M** e **G**.
 -  **1.4 Responsividade:** Deve ser responsiva (adaptável para celular e desktop).
 
 # 2. Animais para Adoção
 *Requisitos para o catálogo de animais disponíveis.*
 
--  **2.1 Card de Perfil:** Listagem contendo foto, nome, idade e descrição breve do animal.
+-  **2.1 Card de Perfil:** Listagem contendo foto, nome, idade, descrição breve do animal, status.
 -  **2.2 Filtragem:** Filtros funcionais por porte (pequeno, médio, grande) e idade.
 -  **2.3 Ação:** Botão de ação direto "Quero adotar" em cada perfil.
 -  **2.4 Manutenção:** Sistema de atualização frequente dos animais disponíveis.
