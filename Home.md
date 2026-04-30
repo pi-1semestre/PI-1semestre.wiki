@@ -32,11 +32,11 @@ Navegue pelas páginas laterais para mais detalhes:
 
 ---
 ## 👥 Equipe
-* **[Gustavo Leme]**(https://github.com/Gusleme)
-* **Pedro Henrique Campos do Carmo** - [Pedro Campos](https://github.com/w-tangly)
-* **Felipe Nunes Ramalho** - [Felipe Nunes](https://github.com/Gusleme)
-* **Jeniffer Camargo de Oliveira** - [Jeniffer Oliveira](https://github.com/jenifferCamar)
-* **Juliana Karla Camargo da Silva** - [Juliana Karla](https://github.com/maxiecuti)
+* [Gustavo Leme](https://github.com/Gusleme)
+* [Pedro Campos](https://github.com/w-tangly)
+* [Felipe Nunes](https://github.com/Gusleme)
+* [Jeniffer Oliveira](https://github.com/jenifferCamar)
+* [Juliana Karla](https://github.com/maxiecuti)
 
 ---
 > *Este projeto faz parte da disciplina de Projeto Integrador do curso de Análise e Desenvolvimento Sistemas.*
