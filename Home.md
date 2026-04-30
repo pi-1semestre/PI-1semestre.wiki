@@ -32,7 +32,8 @@ Navegue pelas páginas laterais para mais detalhes:
 
 ---
 ## 👥 Equipe
-* **Gustavo Leme de Castro** - [(https://github.com/Gusleme)]
+[Google](https://www.google.com)
+* **Gustavo Leme de Castro** - [Gustavo Leme](https://github.com/Gusleme)
 * **Pedro Henrique Campos do Carmo** - [(https://github.com/w-tangly)]
 * **Felipe Nunes Ramalho** - [(https://github.com/Gusleme)]
 
