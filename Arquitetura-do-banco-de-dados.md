@@ -1,13 +1,11 @@
-# Documentação de Arquitetura de Banco de Dados
-
 Esta documentação detalha a arquitetura do banco de dados para o sistema de gestão de animais (provavelmente voltado para adoção ou abrigo), baseada nos modelos conceitual, lógico e físico fornecidos.
 
-## 1. Visão Geral
+# 1. Visão Geral
 O sistema foi projetado para gerenciar o cadastro de animais, vinculando-os a características específicas (espécie, pelagem, porte, sexo) e aos responsáveis (administradores). Além disso, o sistema prevê o gerenciamento de voluntários da ONG e mensagens de contato/feedback.
 
-## 2. Modelos de Dados
+# 2. Modelos de Dados
 
-### 2.1 Modelo Conceitual
+## 2.1 Modelo Conceitual
 O modelo de alto nível identifica as entidades principais e seus relacionamentos:
 - **Entidades Fortes:** Animais, Administradores, Voluntários, Mensagem.
 - **Entidades de Domínio (Atributos):** Pelagem, Espécies, Porte, Sexo (utilizadas para normalização).
@@ -19,7 +17,7 @@ O modelo de alto nível identifica as entidades principais e seus relacionamento
 
 ____
 
-### 2.2 Modelo Lógico
+## 2.2 Modelo Lógico
 Nesta etapa, definem-se os tipos de dados e chaves:
 - **Chaves Primárias (PK):** Identificadas pelo prefixo `#` (ex: `#idAnimal`).
 - **Tipos de Dados:** Uso de `long` para IDs, `varchar` para textos, `int` para idades e `boolean` para o status de disponibilidade.
@@ -29,7 +27,7 @@ Nesta etapa, definem-se os tipos de dados e chaves:
 
 ____
 
-### 2.3 Modelo Físico
+## 2.3 Modelo Físico
 A implementação técnica (esquema SQL):
 - **Nomenclatura:** Tabelas seguem o padrão `tb_` (ex: `tb_animal`).
 - **Chaves Estrangeiras (FK):** A tabela `tb_animal` centraliza as FKs, herdando IDs de todas as tabelas de suporte e da tabela de administradores.
@@ -39,9 +37,9 @@ A implementação técnica (esquema SQL):
 
 ____
 
-## 3. Dicionário de Tabelas Principais
+# 3. Dicionário de Tabelas Principais
 
-### tb_animal
+## tb_animal
 Armazena as informações centrais dos pets.
 - `idAnimal` (INT, PK): Identificador único.
 - `nomeAnimal` (VARCHAR): Nome do pet.
@@ -49,21 +47,21 @@ Armazena as informações centrais dos pets.
 - `disponivel` (BOOLEAN): Status para adoção.
 - **Relacionamentos (FKs):** `tb_especie`, `tb_porte`, `tb_pelagem`, `tb_genero`, `tb_administrador`.
 
-### tb_administrador
+## tb_administrador
 Usuários com permissões de gestão.
 - `idAdministrador` (INT, PK)
 - `emailAdm` (VARCHAR)
 - `senha` (VARCHAR): Armazenamento de credenciais.
 
-### tb_mensagens / tb_emailMessage...
+## tb_mensagens / tb_emailMessage...
 Sistema de logs para comunicações.
 - Vincula o conteúdo da mensagem a um e-mail de origem, garantindo rastreabilidade dos contatos externos.
 
-### tb_voluntarios
+## tb_voluntarios
 Cadastro de colaboradores do projeto.
 - Armazena dados básicos como nome e idade, vinculado a uma tabela de e-mails específica.
 
-## 4. Análise da Arquitetura
+# 4. Análise da Arquitetura
 
 1. **Normalização:** A arquitetura está na 3ª Forma Normal (3FN), pois atributos multidimensionais (como porte e espécie) foram movidos para tabelas separadas, facilitando a manutenção e futuras consultas/filtros.
 2. **Escalabilidade:** O modelo permite adicionar novas espécies ou tipos de pelagem sem alterar a estrutura da tabela principal de animais.
