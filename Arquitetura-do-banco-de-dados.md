@@ -19,22 +19,25 @@ O modelo de alto nível identifica as entidades principais e seus relacionamento
 
 ____
 
-### 2.2 Modelo Lógico (`PI-1SEMESTRE-logico.drawio.png`)
+### 2.2 Modelo Lógico
 Nesta etapa, definem-se os tipos de dados e chaves:
 - **Chaves Primárias (PK):** Identificadas pelo prefixo `#` (ex: `#idAnimal`).
 - **Tipos de Dados:** Uso de `long` para IDs, `varchar` para textos, `int` para idades e `boolean` para o status de disponibilidade.
 - **Normalização:** Observa-se que características como "Espécie" e "Pelagem" foram isoladas em tabelas próprias para evitar redundância.
 
 <img width="782" height="902" alt="PI-1SEMESTRE-logico drawio" src="https://github.com/user-attachments/assets/b4c26d46-adb7-4c94-8bcb-edb144efa9bd" />
+
 ____
 
-### 2.3 Modelo Físico (`585145362-a92d7366-1456-4298-88bf-146b2af1d28f.jpg`)
+### 2.3 Modelo Físico
 A implementação técnica (esquema SQL):
 - **Nomenclatura:** Tabelas seguem o padrão `tb_` (ex: `tb_animal`).
 - **Chaves Estrangeiras (FK):** A tabela `tb_animal` centraliza as FKs, herdando IDs de todas as tabelas de suporte e da tabela de administradores.
 - **Integridade Referencial:** Relacionamentos 1:N bem definidos para garantir que um animal não exista sem uma espécie ou um administrador responsável.
 
 <img width="662" height="308" alt="585145362-a92d7366-1456-4298-88bf-146b2af1d28f" src="https://github.com/user-attachments/assets/3e9d9a04-ddf7-4625-a405-aea9625778bb" />
+
+____
 
 ## 3. Dicionário de Tabelas Principais
 
