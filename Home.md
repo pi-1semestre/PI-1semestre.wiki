@@ -32,9 +32,9 @@ Navegue pelas páginas laterais para mais detalhes:
 
 ---
 ## 👥 Equipe
-* **Gustavo Leme de Castro** - [https://github.com/[Gusleme](https://github.com/Gusleme)]
-* **Pedro Henrique Campos do Carmo** - [https://github.com/w-tangly]
-* **Felipe Nunes Ramalho** - [https://github.com/[FelipeNRamalho](https://github.com/FelipeNRamalho)]
+* **Gustavo Leme de Castro** - [https://github.com/[Gusleme]]
+* **Pedro Henrique Campos do Carmo** - [https://github.com/[w-tangly]]
+* **Felipe Nunes Ramalho** - [https://github.com/[FelipeNRamalho]]
 
 ---
 > *Este projeto faz parte da disciplina de Projeto Integrador do curso de Análise e Desenvolvimento Sistemas.*
