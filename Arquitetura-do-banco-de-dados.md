@@ -1,5 +1,3 @@
-Esta documentação detalha a arquitetura do banco de dados para o sistema de gestão de animais (provavelmente voltado para adoção ou abrigo), baseada nos modelos conceitual, lógico e físico fornecidos.
-
 # 1. Visão Geral
 O sistema foi projetado para gerenciar o cadastro de animais, vinculando-os a características específicas (espécie, pelagem, porte, sexo) e aos responsáveis (administradores). Além disso, o sistema prevê o gerenciamento de voluntários da ONG e mensagens de contato/feedback.
 
