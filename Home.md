@@ -25,14 +25,14 @@ O site busca resolver a dificuldade de centralização de informações sobre an
 
 ## 📋 Estrutura da Wiki
 Navegue pelas páginas laterais para mais detalhes:
-* [Documentação de Requisitos](link-da-pagina)
+* [Documentação de Requisitos](https://github.com/pi-1semestre/PI-1semestre/wiki/Documenta%C3%A7%C3%A3o-de-requisitos)
 * [Arquitetura do Banco de Dados](link-da-pagina)
 * [Guia de Instalação e Execução](link-da-pagina)
 * [Manual do Usuário](link-da-pagina)
 
 ---
 ## 👥 Equipe
-* **Gustavo Leme de Castro** - [Gustavo Leme](https://github.com/Gusleme)
+* **[Gustavo Leme]**(https://github.com/Gusleme)
 * **Pedro Henrique Campos do Carmo** - [Pedro Campos](https://github.com/w-tangly)
 * **Felipe Nunes Ramalho** - [Felipe Nunes](https://github.com/Gusleme)
 * **Jeniffer Camargo de Oliveira** - [Jeniffer Oliveira](https://github.com/jenifferCamar)
