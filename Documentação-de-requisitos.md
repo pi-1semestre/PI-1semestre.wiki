@@ -17,6 +17,7 @@ Requisitos para a porta de entrada da plataforma.
 
 
 
+
 ## 2. Página de Doação
 Requisitos para captação de recursos financeiros.
 
