@@ -1,76 +1,147 @@
-# 1. Página Inicial
-*Requisitos para a porta de entrada da plataforma.*
-
--  **1.1 Impacto:** Deve conter frase de impacto clara e objetiva.
--  **1.2 Visual:** Deve apresentar imagens reais de animais resgatados.
--  **1.3 CTA's (Call to Action):** Deve possuir botões de ação visíveis: **P**, **M** e **G**.
--  **1.4 Responsividade:** Deve ser responsiva (adaptável para celular e desktop).
-
-# 2. Animais para Adoção
-*Requisitos para o catálogo de animais disponíveis.*
-
--  **2.1 Card de Perfil:** Listagem contendo foto, nome, idade, descrição breve do animal, status.
--  **2.2 Filtragem:** Filtros funcionais por porte (pequeno, médio, grande) e idade.
--  **2.3 Ação:** Botão de ação direto "Quero adotar" em cada perfil.
--  **2.4 Manutenção:** Sistema de atualização frequente dos animais disponíveis.
-
-# 3. Como Ajudar
-*Requisitos para captação de recursos e apoio.*
-
--  **3.1 Financeiro:** Informações detalhadas sobre métodos de doação (Pix, cartão de crédito, boleto, etc.).
--  **3.2 Voluntariado:** Seção com formulário ou informações para novos voluntários.
--  **3.3 Lar Temporário:** Explicação e cadastro para o programa de acolhimento temporário.
--  **3.4 Apadrinhamento:** Sistema para apadrinhamento financeiro de animais específicos.
-
-# 4. Histórias e Impacto
-*Requisitos para engajamento e prova social.*
-
--  **4.1 Relatos:** Publicação de histórias reais com foco no "Antes e Depois".
--  **4.2 Mídia:** Galeria de imagens comparativas de resgates bem-sucedidos.
--  **4.3 Dinâmica:** Atualizações periódicas sobre a vida dos animais adotados.
--  **4.4 Branding:** Conteúdo focado em gerar engajamento emocional.
-
-# 5. Sobre o Projeto
-*Requisitos de identidade institucional.*
-
--  **5.1 Identidade:** Apresentação clara da Missão, Visão e Valores da ONG.
--  **5.2 Operação:** Explicação didática de como o projeto funciona no dia a dia.
--  **5.3 Equipe:** Seção dedicada a apresentar os fundadores e membros da equipe.
--  **5.4 Credibilidade:** Informações que reforcem a transparência institucional.
-
-# 6. Transparência
-*Requisitos de prestação de contas e dados.*
-
--  **6.1 Dashboards:** Exibição do número total de animais resgatados.
--  **6.2 Metas Alcançadas:** Exibição do número de adoções realizadas com sucesso.
--  **6.3 Financeiro:** Seção de prestação de contas básica (entrada e saída de recursos).
--  **6.4 Atualização:** Dados devem ser atualizados periodicamente para manter a confiança.
-
-# 7. Contato
-*Requisitos de comunicação direta.*
-
--  **7.1 Formulário:** Formulário de contato simples (Nome, E-mail, Assunto, Mensagem).
--  **7.2 Instantâneo:** Link direto para conversa via WhatsApp.
--  **7.3 Redes Sociais:** Ícones com links para Instagram, Facebook e outras redes.
--  **7.4 Localização:** Endereço ou mapa da sede (se aplicável).
-
-# 8. Denúncias e Resgates
-*Requisitos para a ferramenta de auxílio externo.*
-
--  **8.1 Geolocalização:** Formulário para informar a localização precisa do animal em risco.
--  **8.2 Detalhamento:** Campo de texto para descrição detalhada da situação.
--  **8.3 Provas Visuais:** Opção de upload de imagem (opcional) para triagem rápida.
--  **8.4 Feedback:** Sistema para resposta ou acompanhamento do status do caso reportado.
-
-# 9. Requisitos Técnicos
-*Especificações de infraestrutura e UX.*
-
-| ID | Requisito Técnico | Descrição |
-| :--- | :--- | :--- |
-| 9.1 | **Mobile-First** | Priorização da experiência em dispositivos móveis. |
-| 9.2 | **Performance** | Otimização de imagens e scripts para carregamento rápido. |
-| 9.3 | **Usabilidade** | Interface simples, intuitiva e sem excesso de informações. |
-| 9.4 | **Acessibilidade** | Contraste adequado, tamanhos de fonte legíveis e compatibilidade com leitores de tela. |
-| 9.5 | **Segurança** | Implementação de protocolos de segurança em formulários (SSL, validação de campos). |
+# Requisitos — Apoio Pet
 
 ---
+
+## 1. Página Inicial
+Requisitos para a porta de entrada da plataforma.
+
+### 1.1 Requisitos Funcionais
+- **1.1.1 Impacto:** Deve apresentar frase de impacto clara e objetiva.  
+- **1.1.2 Visual:** Deve exibir imagens reais de animais resgatados.  
+- **1.1.3 CTA’s:** Deve possuir botões de ação visíveis (ex: “Veja mais”, “Adotar”).  
+- **1.1.4 Navegação:** Deve permitir acesso às principais seções do site.  
+- **1.1.5 Estrutura:** Deve apresentar seções como Sobre, Casos e Adoção.  
+- **1.1.6 Responsividade:** Deve ser adaptável para mobile e desktop.  
+- **1.1.7 Usabilidade:** Interface deve ser simples e intuitiva.  
+- **1.1.8 Clareza Visual:** Deve possuir boa organização e legibilidade.  
+- **1.1.9 Performance:** Deve carregar rapidamente.  
+
+---
+
+## 2. Página de Doação
+Requisitos para captação de recursos financeiros.
+
+### 2.1 Requisitos Funcionais
+- **2.1.1 Valores:** Deve apresentar botões de valores (ex: R$10, R$25, R$50).  
+- **2.1.2 Seleção:** Deve permitir selecionar um valor de forma rápida.  
+- **2.1.3 Destaque:** O valor selecionado deve ser destacado visualmente.  
+- **2.1.4 Ação:** Deve possuir botão para confirmar doação.  
+- **2.1.5 Métodos:** Deve informar formas de pagamento (Pix).  
+- **2.1.6 Responsividade:** Deve funcionar em mobile e desktop.  
+- **2.1.7 Acessibilidade:** Botões devem ser fáceis de clicar e visíveis.  
+- **2.1.8 Performance:** Deve carregar rapidamente.  
+
+---
+
+## 3. Página Sobre Nós
+Requisitos institucionais da organização.
+
+### 3.1 Requisitos Funcionais
+- **3.1.1 Identidade:** Deve apresentar missão, visão e valores.  
+- **3.1.2 Conteúdo:** Deve explicar como o projeto funciona.  
+- **3.1.3 Dados:** Deve apresentar informações do projeto.  
+- **3.1.4 Estrutura:** Deve organizar conteúdo em seções.  
+- **3.1.5 Responsividade:** Deve se adaptar a diferentes telas.  
+- **3.1.6 Legibilidade:** Texto deve ser claro e organizado.  
+
+---
+
+## 4. Página Denúncias e Resgates
+Requisitos para auxílio em situações de risco.
+
+### 4.1 Requisitos Funcionais
+- **4.1.1 Descrição:** Deve conter campo de descrição.  
+- **4.1.2 Informação:** Deve orientar o usuário.  
+- **4.1.3 Usabilidade:** Formulário deve ser simples.  
+- **4.1.4 Responsividade:** Deve funcionar em mobile e desktop.  
+- **4.1.5 Clareza:** Informações devem ser fáceis de entender.  
+
+---
+
+## 5. Página de Adoção
+Requisitos para listagem de animais disponíveis.
+
+### 5.1 Requisitos Funcionais
+- **5.1.1 Listagem:** Deve exibir animais em cards.  
+- **5.1.2 Informações:** Cada card deve conter imagem, nome, idade e porte.  
+- **5.1.3 Filtros:** Deve permitir filtro por gato ou cachorro.  
+- **5.1.4 Ação:** Deve conter botão “Quero adotar”.  
+- **5.1.5 Organização:** Layout deve ser em grid organizado.  
+- **5.1.6 Usabilidade:** Navegação deve ser simples.  
+- **5.1.7 Responsividade:** Deve funcionar em todas as telas.  
+
+---
+
+## 6. Página Histórias e Impacto
+Requisitos para engajamento e prova social.
+
+### 6.1 Requisitos Funcionais
+- **6.1.1 Histórias:** Deve exibir relatos reais.  
+- **6.1.2 Imagens:** Deve apresentar imagens dos casos.  
+- **6.1.3 Estrutura:** Deve usar cards organizados.  
+- **6.1.4 Envio:** Deve permitir envio de histórias.  
+- **6.1.5 Engajamento:** Deve gerar conexão emocional.  
+- **6.1.6 Usabilidade:** Conteúdo deve ser fácil de navegar.  
+- **6.1.7 Responsividade:** Deve funcionar em mobile.  
+
+---
+
+## 7. Página Login Administrativo
+Requisitos de acesso ao sistema.
+
+### 7.1 Requisitos Funcionais
+- **7.1.1 Campos:** Deve conter e-mail e senha.  
+- **7.1.2 Ação:** Deve possuir botão de login.  
+- **7.1.3 Acesso:** Deve permitir entrada na área administrativa.  
+- **7.1.4 Segurança:** Deve proteger acesso.  
+- **7.1.5 Usabilidade:** Deve ser simples.  
+- **7.1.6 Responsividade:** Deve funcionar em diferentes telas.  
+
+---
+
+## 8. Página ADM — Cadastro de Animais
+Requisitos para gerenciamento de animais.
+
+### 8.1 Requisitos Funcionais
+- **8.1.1 Formulário:** Deve conter campos de cadastro.  
+- **8.1.2 Dados:** Deve permitir inserir informações do animal.  
+- **8.1.3 Ação:** Deve possuir botão de envio.  
+- **8.1.4 Usabilidade:** Deve ser fácil de preencher.  
+- **8.1.5 Organização:** Campos devem estar bem distribuídos.  
+
+---
+
+## 9. Página ADM — Gestão de Histórias
+Requisitos para gerenciamento de conteúdo.
+
+### 9.1 Requisitos Funcionais
+- **9.1.1 Cadastro:** Deve permitir validar histórias.  
+- **9.1.2 Edição:** Deve permitir editar.  
+- **9.1.3 Exclusão:** Deve permitir excluir.  
+- **9.1.4 Listagem:** Deve exibir histórias.  
+- **9.1.5 Usabilidade:** Deve ser simples de usar.  
+- **9.1.6 Organização:** Deve manter layout limpo.  
+
+---
+
+## 10. Página ADM — Animais Cadastrados
+Requisitos para visualização e controle de dados.
+
+### 10.1 Requisitos Funcionais
+- **10.1.1 Listagem:** Deve exibir animais cadastrados.  
+- **10.1.2 Informações:** Deve mostrar dados básicos.  
+- **10.1.3 Ações:** Deve permitir editar e excluir.  
+- **10.1.4 Organização:** Layout deve ser estruturado.  
+- **10.1.5 Usabilidade:** Deve facilitar gerenciamento.  
+
+---
+
+## 11. Página Cadastro de Voluntário
+Requisitos para participação do usuário.
+
+### 11.1 Requisitos Funcionais
+- **11.1.1 Formulário:** Deve conter nome, idade e e-mail.  
+- **11.1.2 Validação:** Deve validar campos obrigatórios.  
+- **11.1.3 Ação:** Deve possuir botão de envio.  
+- **11.1.4 Usabilidade:** Deve ser simples e rápido.  
+- **11.1.5 Responsividade:** Deve funcionar em todas as telas.  
