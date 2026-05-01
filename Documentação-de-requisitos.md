@@ -1,6 +1,5 @@
 # Requisitos — Apoio Pet
 
----
 
 ## 1. Página Inicial
 Requisitos para a porta de entrada da plataforma.
@@ -16,7 +15,7 @@ Requisitos para a porta de entrada da plataforma.
 - **1.1.8 Clareza Visual:** Deve possuir boa organização e legibilidade.  
 - **1.1.9 Performance:** Deve carregar rapidamente.  
 
----
+
 
 ## 2. Página de Doação
 Requisitos para captação de recursos financeiros.
@@ -31,7 +30,6 @@ Requisitos para captação de recursos financeiros.
 - **2.1.7 Acessibilidade:** Botões devem ser fáceis de clicar e visíveis.  
 - **2.1.8 Performance:** Deve carregar rapidamente.  
 
----
 
 ## 3. Página Sobre Nós
 Requisitos institucionais da organização.
@@ -44,7 +42,6 @@ Requisitos institucionais da organização.
 - **3.1.5 Responsividade:** Deve se adaptar a diferentes telas.  
 - **3.1.6 Legibilidade:** Texto deve ser claro e organizado.  
 
----
 
 ## 4. Página Denúncias e Resgates
 Requisitos para auxílio em situações de risco.
@@ -56,7 +53,6 @@ Requisitos para auxílio em situações de risco.
 - **4.1.4 Responsividade:** Deve funcionar em mobile e desktop.  
 - **4.1.5 Clareza:** Informações devem ser fáceis de entender.  
 
----
 
 ## 5. Página de Adoção
 Requisitos para listagem de animais disponíveis.
@@ -70,7 +66,6 @@ Requisitos para listagem de animais disponíveis.
 - **5.1.6 Usabilidade:** Navegação deve ser simples.  
 - **5.1.7 Responsividade:** Deve funcionar em todas as telas.  
 
----
 
 ## 6. Página Histórias e Impacto
 Requisitos para engajamento e prova social.
@@ -84,7 +79,6 @@ Requisitos para engajamento e prova social.
 - **6.1.6 Usabilidade:** Conteúdo deve ser fácil de navegar.  
 - **6.1.7 Responsividade:** Deve funcionar em mobile.  
 
----
 
 ## 7. Página Login Administrativo
 Requisitos de acesso ao sistema.
@@ -97,7 +91,6 @@ Requisitos de acesso ao sistema.
 - **7.1.5 Usabilidade:** Deve ser simples.  
 - **7.1.6 Responsividade:** Deve funcionar em diferentes telas.  
 
----
 
 ## 8. Página ADM — Cadastro de Animais
 Requisitos para gerenciamento de animais.
@@ -109,7 +102,6 @@ Requisitos para gerenciamento de animais.
 - **8.1.4 Usabilidade:** Deve ser fácil de preencher.  
 - **8.1.5 Organização:** Campos devem estar bem distribuídos.  
 
----
 
 ## 9. Página ADM — Gestão de Histórias
 Requisitos para gerenciamento de conteúdo.
@@ -122,7 +114,7 @@ Requisitos para gerenciamento de conteúdo.
 - **9.1.5 Usabilidade:** Deve ser simples de usar.  
 - **9.1.6 Organização:** Deve manter layout limpo.  
 
----
+
 
 ## 10. Página ADM — Animais Cadastrados
 Requisitos para visualização e controle de dados.
@@ -134,7 +126,7 @@ Requisitos para visualização e controle de dados.
 - **10.1.4 Organização:** Layout deve ser estruturado.  
 - **10.1.5 Usabilidade:** Deve facilitar gerenciamento.  
 
----
+
 
 ## 11. Página Cadastro de Voluntário
 Requisitos para participação do usuário.
