@@ -1,68 +1,50 @@
-# 1. Visão Geral
-O sistema foi projetado para gerenciar o cadastro de animais, vinculando-os a características específicas (espécie, pelagem, porte, sexo) e aos responsáveis (administradores). Além disso, o sistema prevê o gerenciamento de voluntários da ONG e mensagens de contato/feedback.
+# Documentação de Modelagem de Banco de Dados: Sistema de Gestão de Animais
 
-# 2. Modelos de Dados
+## 1. Visão Geral do Projeto
 
-## 2.1 Modelo Conceitual
-O modelo de alto nível identifica as entidades principais e seus relacionamentos:
-- **Entidades Fortes:** Animais, Administradores, Voluntários, Mensagem.
-- **Entidades de Domínio (Atributos):** Pelagem, Espécies, Porte, Sexo (utilizadas para normalização).
-- **Relacionamentos:** - Um Animal **pertence** a uma Espécie, Pelagem, Porte e Sexo (1:N).
-    - Um Administrador **gerencia** N Animais.
-    - Voluntários e Mensagens possuem vínculos com registros de e-mail para comunicação.
+O sistema foi concebido para centralizar o gerenciamento de animais em abrigos, conectando pets a características morfológicas, responsáveis administrativos e uma rede de voluntários. O projeto garante a rastreabilidade de comunicações através de logs de mensagens vinculadas a administradores.
 
-<img width="1024" height="947" alt="PI1sem drawio (1)" src="https://github.com/user-attachments/assets/e1190c9d-ab6e-4051-99b2-e4a80db1b805" />
+## 2. Evolução dos Modelos de Dados
 
-____
+### 2.1 Modelo Conceitual (Entidades e Relacionamentos)
 
-## 2.2 Modelo Lógico
-Nesta etapa, definem-se os tipos de dados e chaves:
-- **Chaves Primárias (PK):** Identificadas pelo prefixo `#` (ex: `#idAnimal`).
-- **Tipos de Dados:** Uso de `long` para IDs, `varchar` para textos, `int` para idades e `boolean` para o status de disponibilidade.
-- **Normalização:** Observa-se que características como "Espécie" e "Pelagem" foram isoladas em tabelas próprias para evitar redundância.
+Esta camada de alto nível estabelece a base semântica do sistema:
 
-<img width="782" height="952" alt="PI-1SEMESTRE-logico drawio (1)" src="https://github.com/user-attachments/assets/a327cd06-6445-4195-befe-dd61d9a3145f" />
-____
+* **Entidades Fortes:** Animais, Administradores, Voluntários e Mensagem.
+* **Normalização:** Utiliza entidades de domínio (Pelagem, Espécies, Porte, Sexo) para evitar redundâncias, permitindo que cada animal pertença a uma categoria específica (1:N).
+* **Gestão:** Administradores gerenciam animais (N:1), enquanto voluntários são integrados ao sistema de comunicação por e-mail.
+<img width="1151" height="820" alt="PI1sem drawio (1)" src="https://github.com/user-attachments/assets/abc2d5f2-2eae-4f5a-89d9-e718c6ddd176" />
 
 
+### 2.2 Modelo Lógico (Estrutura e Tipos)
 
-## 2.3 Modelo Físico
-A implementação técnica (esquema SQL):
-- **Nomenclatura:** Tabelas seguem o padrão `tb_` (ex: `tb_animal`).
-- **Chaves Estrangeiras (FK):** A tabela `tb_animal` centraliza as FKs, herdando IDs de todas as tabelas de suporte e da tabela de administradores.
-- **Integridade Referencial:** Relacionamentos 1:N bem definidos para garantir que um animal não exista sem uma espécie ou um administrador responsável.
+A transição para o modelo lógico refinou os tipos de dados para assegurar a consistência:
 
-<img width="1211" height="656" alt="Captura de tela 2026-06-11 122453" src="https://github.com/user-attachments/assets/4a0d1782-ff93-46fe-8061-5d5fff4459c5" />
->
+* **Padronização:** Adoção de `long` para identificadores, `varchar` para textos, `int` para idades e `boolean` para status de disponibilidade.
+* **Chaves:** Identificação explícita de chaves primárias (PK) e estruturação de chaves estrangeiras (FK) para ligar as entidades de domínio à tabela principal `animais`.
+<img width="781" height="908" alt="PI-1SEMESTRE-logico drawio (1)" src="https://github.com/user-attachments/assets/ec42919b-5c7c-4562-bd75-85d589b5759f" />
 
-____
+### 2.3 Modelo Físico (Implementação SQL)
 
-# 3. Dicionário de Tabelas Principais
+A implementação física concretiza o banco de dados relacional:
 
-## tb_animal
-Armazena as informações centrais dos pets.
-- `idAnimal` (INT, PK): Identificador único.
-- `nomeAnimal` (VARCHAR): Nome do pet.
-- `idade` (VARCHAR): Idade (nota-se divergência entre o modelo lógico como `int` e físico como `varchar`).
-- `disponivel` (BOOLEAN): Status para adoção.
-- **Relacionamentos (FKs):** `tb_especie`, `tb_porte`, `tb_pelagem`, `tb_genero`, `tb_administrador`.
+* **Nomenclatura:** Padronização com o prefixo `tb_` (ex: `tb_animal`, `tb_administrador`).
+* **Integridade:** A tabela `tb_animal` atua como o núcleo, centralizando todas as chaves estrangeiras (`tb_especie`, `tb_porte`, `tb_pelagem`, `tb_genero`, `tb_administrador`), o que garante a integridade referencial.
+* **Observação técnica:** Identificou-se uma divergência no campo `idade` entre o modelo lógico (`int`) e o físico (`varchar`), que deve ser padronizado para `INT` para otimizar consultas.
+<img width="1161" height="728" alt="Captura de tela 2026-06-11 201440" src="https://github.com/user-attachments/assets/87ed76d4-117e-4258-822d-44135b21947a" />
 
-## tb_administrador
-Usuários com permissões de gestão.
-- `idAdministrador` (INT, PK)
-- `emailAdm` (VARCHAR)
-- `senha` (VARCHAR): Armazenamento de credenciais.
+## 3. Dicionário 
+de Dados Resumido
 
-## tb_mensagens / tb_emailMessage...
-Sistema de logs para comunicações.
-- Vincula o conteúdo da mensagem a um e-mail de origem, garantindo rastreabilidade dos contatos externos.
+| Tabela | Função Principal | Principais Campos |
+| --- | --- | --- |
+| `tb_animal` | Cadastro de pets | `id_animal` (PK), `nome`, `idadeAnimal`, `disponivel` |
+| `tb_administrador` | Gestão do sistema | `id_adm` (PK), `email`, `senha` |
+| `tb_voluntario` | Colaboradores | `idvoluntarios` (PK), `nome`, `idade`, `email` |
+| `tb_mensagem` | Logs de feedback | `id_mensagem` (PK), `mensagem`, `nomeAnimal` |
 
-## tb_voluntarios
-Cadastro de colaboradores do projeto.
-- Armazena dados básicos como nome e idade, vinculado a uma tabela de e-mails específica.
+## 4. Análise de Qualidade e Arquitetura
 
-# 4. Análise da Arquitetura
-
-1. **Normalização:** A arquitetura está na 3ª Forma Normal (3FN), pois atributos multidimensionais (como porte e espécie) foram movidos para tabelas separadas, facilitando a manutenção e futuras consultas/filtros.
-2. **Escalabilidade:** O modelo permite adicionar novas espécies ou tipos de pelagem sem alterar a estrutura da tabela principal de animais.
-3. **Segurança:** A separação de administradores e voluntários em tabelas distintas permite uma gestão de permissões (ACL) mais clara no desenvolvimento do software.
+1. **Normalização (3FN):** A estrutura está na 3ª Forma Normal, com atributos multidimensionais isolados em tabelas de suporte, facilitando a escalabilidade.
+2. **Escalabilidade:** Novas categorias (espécies, portes) podem ser adicionadas sem impacto na estrutura central da tabela `tb_animal`.
+3. **Segurança:** A separação lógica entre `administrador` e `voluntário` possibilita a implementação eficiente de Controle de Acesso (ACL) para diferentes perfis de usuários.
