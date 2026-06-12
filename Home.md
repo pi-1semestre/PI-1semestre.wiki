@@ -27,8 +27,7 @@ O site busca resolver a dificuldade de centralização de informações sobre an
 Navegue pelas páginas laterais para mais detalhes:
 * [Documentação de Requisitos](https://github.com/pi-1semestre/PI-1semestre/wiki/Documenta%C3%A7%C3%A3o-de-requisitos)
 * [Arquitetura do Banco de Dados](https://github.com/pi-1semestre/PI-1semestre/wiki/Arquitetura-do-banco-de-dados)
-* [Guia de Instalação e Execução](link-da-pagina)
-* [Manual do Usuário](link-da-pagina)
+* [Ferramentas e tecnologias utilizadas]()
 
 ---
 ## 👥 Equipe
