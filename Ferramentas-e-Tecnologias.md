@@ -23,8 +23,8 @@ Esta seção detalha o conjunto de tecnologias, ferramentas e instrumentos empre
 * [Google Stitch](https://stitch.withgoogle.com/)
 
 ## Ferramentas para prototipação
-* [Google Stitch](https://stitch.withgoogle.com/)(Prototipação inicial)
-* [Figma](https://www.figma.com/design/hqaGj05jBdEYRGA6YbQFq7/Apoio-Pet?node-id=19-213&p=f&t=bJc3Gog8iho3W8YH-0)(Prototipação final)
+* [Google Stitch](https://stitch.withgoogle.com/) (Prototipação inicial)
+* [Figma](https://www.figma.com/design/hqaGj05jBdEYRGA6YbQFq7/Apoio-Pet?node-id=19-213&p=f&t=bJc3Gog8iho3W8YH-0) (Prototipação final)
 
 ## Ferramentas para documentação
 * [Draw.io](https://app.diagrams.net/)
