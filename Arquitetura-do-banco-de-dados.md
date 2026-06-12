@@ -2,7 +2,7 @@
 
 ## 1. Visão Geral do Projeto
 
-O sistema foi concebido para centralizar o gerenciamento de animais em abrigos, conectando pets a características morfológicas, responsáveis administrativos e uma rede de voluntários. O projeto garante a rastreabilidade de comunicações através de logs de mensagens vinculadas a administradores.
+O sistema foi concebido para centralizar o gerenciamento de animais da ONG Apoio Pet, conectando pets a características morfológicas, responsáveis administrativos e uma rede de voluntários/apoiadores do projeto. O projeto garante a rastreabilidade de comunicações através de logs de mensagens vinculadas a administradores.
 
 ## 2. Evolução dos Modelos de Dados
 
@@ -30,18 +30,16 @@ A implementação física concretiza o banco de dados relacional:
 
 * **Nomenclatura:** Padronização com o prefixo `tb_` (ex: `tb_animal`, `tb_administrador`).
 * **Integridade:** A tabela `tb_animal` atua como o núcleo, centralizando todas as chaves estrangeiras (`tb_especie`, `tb_porte`, `tb_pelagem`, `tb_genero`, `tb_administrador`), o que garante a integridade referencial.
-* **Observação técnica:** Identificou-se uma divergência no campo `idade` entre o modelo lógico (`int`) e o físico (`varchar`), que deve ser padronizado para `INT` para otimizar consultas.
 <img width="1161" height="728" alt="Captura de tela 2026-06-11 201440" src="https://github.com/user-attachments/assets/87ed76d4-117e-4258-822d-44135b21947a" />
 
-## 3. Dicionário 
-de Dados Resumido
+## 3. Dicionário de Dados Resumido
 
 | Tabela | Função Principal | Principais Campos |
 | --- | --- | --- |
 | `tb_animal` | Cadastro de pets | `id_animal` (PK), `nome`, `idadeAnimal`, `disponivel` |
 | `tb_administrador` | Gestão do sistema | `id_adm` (PK), `email`, `senha` |
 | `tb_voluntario` | Colaboradores | `idvoluntarios` (PK), `nome`, `idade`, `email` |
-| `tb_mensagem` | Logs de feedback | `id_mensagem` (PK), `mensagem`, `nomeAnimal` |
+| `tb_mensagem` | Relatos de colaboradores e da comunidade | `id_mensagem` (PK), `mensagem`, `nomeAnimal` |
 
 ## 4. Análise de Qualidade e Arquitetura
 
