@@ -17,10 +17,14 @@ Esta seção detalha o conjunto de tecnologias, ferramentas e instrumentos empre
 * **Github Desktop:** 3.5.12
 
 ## Inteligências artificiais utilizadas para o auxílio
-* Kilo Code
-* Gemini Enterprise
-* Chat GPT
-* Google Stitch
+* [Kilo Code](https://kilo.ai/)
+* [Gemini Enteprise](https://cloud.google.com/gemini-enterprise)
+* [Chat GPT](https://chatgpt.com/)
+* [Google Stitch](https://stitch.withgoogle.com/)
+
+## Ferramentas para prototipação
+* [Google Stitch](https://stitch.withgoogle.com/)
+* [Figma](coloca o link privado)
 
 ## Ferramentas para documentação
 * [Draw.io](https://app.diagrams.net/)
