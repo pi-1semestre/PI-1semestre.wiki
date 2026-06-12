@@ -7,6 +7,9 @@ Esta seção detalha o conjunto de tecnologias, ferramentas e instrumentos empre
 * **Visual Studio Code:** 1.124.0
 
 ## Tecnologias e ferramentas
+* **HTML5**
+* **CSS**
+* **JavaScript:** ES2025
 * **Java Spring Boot:** 3.2.5
 * **MySQL Workbench:** 8.0.46
 * **JDK:** 21.0.11
