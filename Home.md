@@ -17,12 +17,6 @@ O site busca resolver a dificuldade de centralização de informações sobre an
 4.  **Área Administrativa:** Cadastro, edição e remoção de perfis de animais.
 5.  **Página de Doações:** Informações sobre como apoiar a ONG financeiramente ou com insumos.
 
-## 🛠️ Tecnologias Utilizadas
-* **Frontend:** HTML5, CSS
-* **Backend:** Java Spring Boot
-* **Banco de Dados:** MySQL
-* **Design:** Figma e Google Stitch (para prototipagem)
-
 ## 📋 Estrutura da Wiki
 Navegue pelas páginas laterais para mais detalhes:
 * [Documentação de Requisitos](https://github.com/pi-1semestre/PI-1semestre/wiki/Documenta%C3%A7%C3%A3o-de-requisitos)
